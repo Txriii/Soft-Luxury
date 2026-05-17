@@ -1,0 +1,189 @@
+/* -----------------------------------
+   GLOBAL RESET + BASE STYLES
+----------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fdf7fa;
+    color: #4a3b3b;
+    line-height: 1.7;
+}
+
+/* -----------------------------------
+   NAVIGATION
+----------------------------------- */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 20px 0;
+    background: #f7dce7;
+    border-bottom: 1px solid #eac3d3;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4a3b3b;
+    font-weight: 600;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #b86a8b;
+}
+
+/* -----------------------------------
+   LOGO
+----------------------------------- */
+.logo {
+    height: 180px;
+    display: block;
+    margin: 30px auto 10px auto;
+    animation: fadeIn 1.2s ease;
+}
+
+/* -----------------------------------
+   HERO SECTION
+----------------------------------- */
+.hero {
+    background: linear-gradient(180deg, #fce8ef, #f7d4df);
+    padding: 60px 20px;
+    border-radius: 20px;
+    max-width: 1100px;
+    margin: 20px auto;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    animation: fadeInUp 1.2s ease;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #4a3b3b;
+}
+
+.tagline {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #6d5555;
+}
+
+/* -----------------------------------
+   BUTTONS
+----------------------------------- */
+.btn-container {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #b86a8b;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 10px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #9d5675;
+}
+
+.btn-light {
+    background-color: #f5e1ea;
+    color: #4a3b3b;
+}
+
+.btn-light:hover {
+    background-color: #e8c9d7;
+}
+
+/* -----------------------------------
+   SECTION DIVIDER
+----------------------------------- */
+.section-divider {
+    width: 80%;
+    height: 2px;
+    background: #e3b7c8;
+    margin: 40px auto;
+    border-radius: 2px;
+}
+
+/* -----------------------------------
+   WELCOME TEXT
+----------------------------------- */
+.welcome-text {
+    text-align: center;
+    max-width: 900px;
+    margin: 40px auto;
+    font-size: 20px;
+    color: #4a3b3b;
+    animation: fadeIn 1.2s ease;
+}
+
+/* -----------------------------------
+   FOOTER
+----------------------------------- */
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 16px;
+    color: #7a5a5a;
+}
+
+/* -----------------------------------
+   ANIMATIONS
+----------------------------------- */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* -----------------------------------
+   PINTEREST MASONRY GALLERY
+----------------------------------- */
+.masonry-gallery {
+    column-count: 3;
+    column-gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.masonry-gallery img {
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    display: block;
+    break-inside: avoid;
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+.masonry-gallery img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .masonry-gallery { column-count: 2; }
+}
+
+@media (max-width: 600px) {
+    .masonry-gallery { column-count: 1; }
+}
